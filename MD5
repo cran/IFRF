@@ -1,0 +1,10 @@
+ba75d64ba2f5458aa22a1f92de22a586 *DESCRIPTION
+6d7fc36d9d945a592b1954468b3c9d55 *NAMESPACE
+600eccdbd8dc01503c39d245d5bce6ac *R/IFRF.R
+36f4ba88e68cf502d5c8a99d1851c84a *R/features.R
+826ec6b7da33ece3743a874780760382 *R/ifcm.R
+b13414c337d02a5edc49ef892a11dae4 *R/tuning.R
+6af8e7644a2c366a25339b1923c9a048 *build/partial.rdb
+16a07b8fd9d62d093c0ad9d5c78a20d0 *man/IFRF.Rd
+dd67e818bcd3805f1cf1d6d1927719a7 *tests/testthat.R
+985320884a273b9806c6addeff682eb4 *tests/testthat/test-IFRF.R
